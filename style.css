@@ -1,0 +1,28 @@
+body {
+   font-family: 'Arial', sans-serif;
+   background: linear-gradient(135deg, #FFE4E1, #FFB6C1);
+   text-align: center;
+   padding: 20px;
+   color: #4B0082;
+}
+container {
+   max-width: 600px;
+   margin: 0 auto;
+   padding: 20px;
+   background: #FFF5EE;
+   border: 5px solid #FF69B4;
+   border-radius: 15px;
+   box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+h1 {
+   font-size: 36px;
+   color: #FF1493;
+}
+p {
+   font-size: 18px;
+   line-height: 1.6;
+}
+rakhi {
+   font-size: 50px;
+   margin: 20px 0;
+}
